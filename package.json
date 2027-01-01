@@ -22,13 +22,13 @@
     "postcss": "8.5.34",
     "react": "^19.3.0",
     "react-dom": "^19.3.1",
-    "tailwindcss": "4.3.0",
+    "tailwindcss": "4.3.5",
     "typescript": "7.0.2"
   },
   "devDependencies": {
     "autoprefixer": "^10.6.1",
     "postcss": "^8.5.34",
-    "tailwindcss": "^4.3.0"
+    "tailwindcss": "^4.3.5"
   },
   "description": "This is a starter template for building Next.js 13 applications with Firebase. It provides a solid foundation for developing modern web applications with server-side rendering, authentication, and real-time data synchronization.",
   "main": "next.config.js",
